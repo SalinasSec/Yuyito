@@ -1,0 +1,19 @@
+# Ignorar archivos de entorno
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+env/
+
+# Archivos del sistema
+.DS_Store
+
+# Carpeta .git interna si existe dentro del proyecto
+YUY1T0/.git/
+
+# Archivos temporales
+*.log
